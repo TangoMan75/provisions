@@ -982,7 +982,7 @@ _docker_compose_stop() {
 _get_docker_compose() {
     # Synopsis: _get_docker_compose
 
-    if [ "$(docker compose >/dev/null 2>&1)" ]; then
+    if docker compose >/dev/null 2>&1; then
         echo 'docker compose'
 
         return 0
